@@ -6,6 +6,8 @@ The goal of this project is to teach you the fundamentals of Machine Learning in
 
 **Note**: If you are looking for the notebooks for the TensorFlow/Keras version of this book, check out [ageron/handson-ml3](https://github.com/ageron/handson-ml3).
 
+**Note**: If you prefer [Polars](https://pola.rs/) over Pandas, check out [PGupta-Git/handson-mlp (polars branch)](https://github.com/PGupta-Git/handson-mlp/tree/polars_integration), a community-maintained Polars version of this project (see [#23](https://github.com/ageron/handson-mlp/issues/23)).
+
 ## Quick Start
 
 ### Want to play with these notebooks online without having to install anything?
