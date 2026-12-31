@@ -22,7 +22,7 @@ Choose the appropriate image, depending on your platform.
 # CPU only
 docker pull ageron/handson-mlp:cpu
 
-# Nvidia GPU with CUDA 12.6 compute platform
+# Nvidia GPU with CUDA 12.6 compute platform (amd64 only)
 docker pull ageron/handson-mlp:cu126
 ```
 
@@ -36,7 +36,7 @@ cd handson-mlp
 docker build -t ageron/handson-mlp:cpu -f docker/Dockerfile --build-arg PT_VARIANT=cpu .
 ```
 
-If you want to build the Nvidia CUDA 12.6 variant, replace `cpu` with `cu126`. In the commands below, I'll use `cpu`, but you can replace `cpu` with the appropriate variant for your hardware.
+If you want to build the Nvidia CUDA 12.6 variant, replace `cpu` with `cu126` (this requires an amd64 machine). In the commands below, I'll use `cpu`, but you can replace `cpu` with the appropriate variant for your hardware.
 
 > NOTE: You can see the list of available variants by visiting [PyTorch's download page](https://pytorch.org/get-started/locally/) and selecting Linux (even if you are on Windows or MacOS).
 

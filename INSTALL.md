@@ -54,7 +54,7 @@ source .venv/bin/activate  # on Windows, replace with same command as in step 2
 uv pip uninstall torch torchvision torchaudio
 
 # For an Nvidia CUDA 12.9 GPU (for other CUDA platforms, replace cu129 as needed)
-uv pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu129
+uv pip install --torch-backend cu129 -r pyproject.toml
 ```
 
 **NOTE**: If you have a MacBook with MPS support ([Metal Performance Shaders](https://developer.apple.com/documentation/metalperformanceshaders)) then you don't need to upgrade the PyTorch libraries, as the default versions support MPS out of the box.
